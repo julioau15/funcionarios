@@ -30,22 +30,18 @@ main{
 
 h1{
     font-family: sans-serif;
-    font-size: 5vw;
+    font-size: 6vw;
 }
 
 h2{
     font-family: sans-serif;
-    font-size: 1vw;
+    font-size: 4vw;
     padding: 10px 20px;
     background-color: black;
     color: white;
     transition: 2s;
 }
 
-p{
-    font-family: sans-serif;
-    font-size: 3vw;
-}
 
 h2:hover{
     font-family: sans-serif;
@@ -64,23 +60,25 @@ h2:hover{
 }
 
 img{
-    width: 3vw;
+    width: 5vw;
 }
 
 a{
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 15px;
+    padding: 25px;
+    
 }
 
 p{
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 1vw;
+    font-size: 1.5vw;
 }
 
 .frontend{
-    font-size: 25px;
+    font-size: 4vw;
+    font-family: sans-serif;
 }
 
 .principal{
@@ -92,4 +90,5 @@ p{
     flex-direction: column;
     justify-content: center;
 }
+
 
